@@ -1,5 +1,11 @@
 # Phone Catalogue
 
+## Demo
+
+A deployed version of the website is available at:
+
+https://ExtymAndriy.github.io/react_phone-catalog/
+
 ## Introduction
 
 Phone Catalogue is a React project that implements an interface for browsing mobile phones, tablets, and accessories. The project was created to demonstrate a responsive catalogue with filtering, sorting, and product pages.
@@ -59,12 +65,6 @@ npm start
 ## Usage
 
 After starting the server, you will be able to browse the project's home page, navigate through product categories, open product details, and explore accessories. Data is loaded from `public/api`.
-
-## Demo
-
-A deployed version of the website is available at:
-
-`https://ExtymAndriy.github.io/react_phone-catalog/`
 
 ## Technologies Used
 
